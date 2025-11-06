@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Averia+Serif+Libre:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Ephesis&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities{
+  .drop-shadow{
+    filter: drop-shadow(-6px 8px 15px rgba(0,0,0,0.2));
+
+  }
+}
+
+
+
+.active{
+  border-bottom: 1px solid red;
+  color: red
+}
+
+.lo{
+  background-image: url('../src/assets/wh.jpg');
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 100%;
+
+}
+.np{
+  background-image: url('../src/assets/li.jpg');
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 100%;
+
+}
